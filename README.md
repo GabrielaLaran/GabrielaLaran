@@ -1,16 +1,36 @@
-## Hi there 👋
+# Bem vindo(a) Eu sou a Gabriela e tenho 18 anos 😸
 
-<!--
-**GabrielaLaran/GabrielaLaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na UFPR.
 
-Here are some ideas to get you started:
+💻 Tenho interesse em desenvolvimento de software, desenvolvimento web e robótica.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Participante do YAPIRA, projeto universitário de robótica, com foco em programação e desenvolvimento de robôs.
+
+### 🛠️ Tecnologias e ferramentas
+
+**Desenvolvimento web**
+- HTML
+- CSS
+- JavaScript
+
+**Linguagens de programação**
+- Pascal
+- C++
+- Python
+
+**Ferramentas e design**
+- Git e GitHub
+- Figma
+- SolidWorks
+- Excel
+
+### 🌱 Sobre mim
+
+- Gosto de aprender novas tecnologias explorando e experimentando ferramentas.
+- Tenho interesse em programação, design de interfaces e desenvolvimento de soluções tecnológicas.
+
+### 📝 Idiomas
+- Inglês fluente.
+
+
+📍 Curitiba – PR
